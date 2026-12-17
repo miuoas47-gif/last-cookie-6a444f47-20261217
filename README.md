@@ -1,8 +1,8 @@
 # My Mouth Filed for Custody
 
 [![make.fun bounty](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47.svg)](https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47)
-[![make.fun rank](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/rank.svg?owner=miuoas47-gif&repo=last-cookie-6a444f47-20261217)](https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47)
-[![make.fun reward](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/reward.svg?owner=miuoas47-gif&repo=last-cookie-6a444f47-20261217)](https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47)
+[![make.fun rank](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/miuoas47-gif/last-cookie-6a444f47-20261217/rank.svg)](https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47)
+[![make.fun reward](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/miuoas47-gif/last-cookie-6a444f47-20261217/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47)
 
 A one-line excuse for eating the last Christmas cookie:
 
